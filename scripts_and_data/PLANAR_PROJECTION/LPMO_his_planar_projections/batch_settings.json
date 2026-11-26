@@ -1,0 +1,26 @@
+{
+  "pipeline_version": "3.0.0",
+  "settings": {
+    "pixel_size_A": 0.25,
+    "point_radius_A": 0.75,
+    "point_visibility": "hpr",
+    "hpr_camera_distance_factor": 100.0,
+    "hpr_radius_factor": 10000.0,
+    "padding_pixels": 1,
+    "roi_radius_A": null,
+    "max_depth_A": null,
+    "charge_scale": 1.0,
+    "method": "auto",
+    "max_grid_pixels": 1000000
+  },
+  "protein_axis": {
+    "direction": [
+      -0.9975257504737363,
+      0.0603857264547547,
+      -0.03599918307879607
+    ],
+    "source": "explicit shared axis",
+    "assumption": "All proteins are rotationally aligned and use the supplied axis point."
+  },
+  "surface_count": 172
+}

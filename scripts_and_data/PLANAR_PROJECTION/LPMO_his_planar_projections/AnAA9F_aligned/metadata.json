@@ -1,0 +1,136 @@
+{
+  "format_version": 3,
+  "pipeline_version": "3.0.0",
+  "projection_request": {
+    "pipeline_version": "3.0.0",
+    "name": "AnAA9F_aligned",
+    "kind": "protein",
+    "input_sha256": "259bb4a39452a37c15096e02c06faf71a81ddbc4414873efc16933a0ab5ff497",
+    "settings": {
+      "pixel_size_A": 0.25,
+      "point_radius_A": 0.75,
+      "point_visibility": "hpr",
+      "hpr_camera_distance_factor": 100.0,
+      "hpr_radius_factor": 10000.0,
+      "padding_pixels": 1,
+      "roi_radius_A": null,
+      "max_depth_A": null,
+      "charge_scale": 1.0,
+      "method": "auto",
+      "max_grid_pixels": 1000000
+    },
+    "axis_point_A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outward_axis": [
+      -0.9975257504737364,
+      0.06038572645475471,
+      -0.03599918307879608
+    ],
+    "u_hint": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "facet": null,
+    "mesh_sha256": {}
+  },
+  "input_path": "/home/chiara/Desktop/COMENZE/LPMOs/LPMO_surfmap/LPMOs_his_rad0.5_s2/AnAA9F_aligned/output_SURFMAP_AnAA9F_aligned_bfactor/AnAA9F_aligned_bfactor_mapped_shell.pdb",
+  "input_sha256": "259bb4a39452a37c15096e02c06faf71a81ddbc4414873efc16933a0ab5ff497",
+  "mesh_audit": null,
+  "frame": {
+    "axis_point_A": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "normal": [
+      -0.9975257504737364,
+      0.06038572645475471,
+      -0.03599918307879608
+    ],
+    "u_axis": [
+      -0.06034644230110563,
+      -0.99817511692114,
+      -0.0021778110725660937
+    ],
+    "v_axis": [
+      -0.03606499748244091,
+      0.0,
+      0.9993494463682819
+    ],
+    "plane_origin_A": [
+      -22.049280304930512,
+      1.3347643490761196,
+      -0.7957249004107636
+    ],
+    "support_offset_A": 22.103971044816696,
+    "reconstruction_max_error_A": 1.4266257867675778e-14
+  },
+  "settings": {
+    "pixel_size_A": 0.25,
+    "point_radius_A": 0.75,
+    "point_visibility": "hpr",
+    "hpr_camera_distance_factor": 100.0,
+    "hpr_radius_factor": 10000.0,
+    "padding_pixels": 1,
+    "roi_radius_A": null,
+    "max_depth_A": null,
+    "charge_scale": 1.0,
+    "method": "auto",
+    "max_grid_pixels": 1000000
+  },
+  "summary": {
+    "shell_points": 10776,
+    "contributing_points": 2418,
+    "visibility_candidate_points": 2596,
+    "grid_rows": 221,
+    "grid_columns": 193,
+    "valid_pixels": 24253,
+    "grid_occupancy_fraction": 0.5686118209739057,
+    "roi_pixels": 42653,
+    "roi_coverage_fraction": 0.5686118209739057,
+    "depth_min_A": 0.0,
+    "depth_median_A": 7.705241920906108,
+    "depth_max_A": 32.48450038507133,
+    "charge_min": -0.94,
+    "charge_max": 0.81,
+    "reconstruction_max_error_A": 1.4266257867675778e-14,
+    "origin_column": 96,
+    "origin_row": 110,
+    "pixel_size_A": 0.25,
+    "method": "points",
+    "max_representative_lateral_offset_A": 0.7499747949069543
+  },
+  "point_visibility_audit": {
+    "method": "hpr",
+    "status": "approximate point-cloud visibility",
+    "camera_A": [
+      -8418.020650241058,
+      509.2817724856035,
+      -304.0348298059983
+    ],
+    "camera_distance_A": 8416.786750892528,
+    "camera_anchor": "Full-shell centroid projected onto the support plane; independent of map-centre choice",
+    "radius_A": 84676755.59340891,
+    "retained_points": 2596,
+    "camera_distance_factor": 100.0,
+    "radius_factor": 10000.0,
+    "reference": "Katz, Tal & Basri (2007), DOI: 10.1145/1276377.1276407",
+    "limitation": "Finite distant-camera visibility estimate, not exact parallel-ray mesh occlusion."
+  },
+  "facet_audit": null,
+  "array_convention": "map[row,column]; row follows increasing v; column follows increasing u; origin=lower for plotting",
+  "units": {
+    "coordinates": "angstrom",
+    "depth": "angstrom",
+    "charge": "input mapped charge / charge_scale"
+  },
+  "centering": "Protein His-brace-aligned axis intersection; no footprint recentering.",
+  "contact_model": "Global support plane of the complete shell, including protrusions outside an optional ROI.",
+  "visibility": "Approximate point-cloud visibility plus bounded-disc z-buffer. Connectivity is unavailable; inspect point_visibility_audit.",
+  "charge_model": "Mapped surface descriptor; repeated atomic charges are not independent physical point charges.",
+  "missing_values": "NaN outside observed/selected support; consult valid_mask. Zero depth/charge is a real value."
+}

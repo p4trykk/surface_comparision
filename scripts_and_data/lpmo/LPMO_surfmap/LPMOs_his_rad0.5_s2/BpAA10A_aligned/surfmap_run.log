@@ -1,0 +1,67 @@
+COMMAND: /home/chiara/Desktop/COMENZE/Comenze_pipeline/Surface_analysis/surfmap_clean/surface_comparison/surfmap_env/bin/surfmap -pdb /home/chiara/Desktop/COMENZE/LPMOs/lpmocat/LPMO_aligned_his/BpAA10A_aligned.pdb -tomap bfactor -rad 0.5 -s 2 --keep --bfactor-normalize --write-mapped-shell-pdb --nosmooth --clean-map --png
+RETURN_CODE: 0
+STATUS: OK
+ELAPSED_SECONDS: 4.33
+
+--- STDOUT ---
+
+SURFMAP: Projection of protein surface features on 2D map
+Copyright (C) 2021  H. Schweke
+Version: 2.2.0
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+--------------------------------------------------------------------------------
+SURFMAP relies on the use of MSMS (version 2.6.1) - Copyright (c) M. F. Sanner, 1994.
+
+As a corollary of MSMS's license terms and conditions, by using SURFMAP,
+you agree to acknowledge the use of the MSMS software that results in any 
+published work, including scientific papers, films and videotapes by 
+citing the following reference:
+
+    Sanner, M.F., Spehner, J.-C., and Olson, A.J. (1996) Reduced surface:
+    an efficient way to compute molecular surfaces. Biopolymers, Vol. 38.,
+    (3), 305-320.
+
+MSMS is free for academic use. For commercial use please contact
+M. F. Sanner at sanner@scripps.edu.
+--------------------------------------------------------------------------------
+If you use SURFMAP for your research, please cite the following
+papers:
+    - Hugo Schweke, Marie-Hélène Mucchielli, Nicolas Chevrollier,
+      Simon Gosset, Anne Lopes (2021) SURFMAP: a software for mapping
+      in two dimensions protein surface features. bioRxiv
+      2021.10.15.464543; doi: https://doi.org/10.1101/2021.10.15.464543
+
+    - Sanner, M.F., Spehner, J.-C., and Olson, A.J. (1996) Reduced 
+      surface: an efficient way to compute molecular surfaces. 
+      Biopolymers, Vol. 38., (3), 305-320.
+--------------------------------------------------------------------------------
+
+X_proj:  -6.609 -7.129 -7.838 -4.695 -4.458 -4.304 0.993 0.045 0.405 -2.368 
+Y_proj:  -4.872 -4.879 -5.617 -0.755 -1.224 0.215 -3.11 -4.072 -3.975 -7.988 
+value:  0.33 0.33 0.33 0.33 0.33 0.33 0.33 0.33 0.33 0.33 
+
+
+--- STDERR ---
+SURFACE MAPPING OF THE BFACTOR PROPERTY
+Step 1: computing a shell around the protein surface
+Step 2: computing the property values and/or assign it to the shell particles
+Step 3: computing the 2D sinusoidal projection coordinates of each shell particle
+Step 4: dividing the 2D projection into 180x90 cells and smoothing the values
+Step 5: computing the 2D map

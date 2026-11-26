@@ -1,0 +1,9 @@
+{
+  "direction": [
+    -0.9975257504737363,
+    0.0603857264547547,
+    -0.03599918307879607
+  ],
+  "source": "explicit shared axis",
+  "assumption": "All proteins are rotationally aligned and use the supplied axis point."
+}

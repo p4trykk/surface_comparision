@@ -1,0 +1,6 @@
+#!/home/chiara/Desktop/COMENZE/Comenze_pipeline/Surface_analysis/surfmap_clean/surface_comparison/surfmap_env/bin/python
+import sys
+from pdb2pqr.main import dx_to_cube
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(dx_to_cube())

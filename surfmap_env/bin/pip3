@@ -1,0 +1,8 @@
+#!/home/chiara/Desktop/COMENZE/Comenze_pipeline/Surface_analysis/surfmap_clean/surface_comparison/surfmap_env/bin/python
+# -*- coding: utf-8 -*-
+import re
+import sys
+from pip._internal.cli.main import cli
+if __name__ == '__main__':
+    sys.argv[0] = re.sub(r'(-script\.pyw|\.exe)?$', '', sys.argv[0])
+    sys.exit(cli())

@@ -1,0 +1,8 @@
+pdb,rad,s,status,return_code,output_dir,error
+Alpha_Chitin_11_3_5_50A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Alpha_Chitin_11_3_5_50A_4amber_aligned,
+Alpha_Chitin_13_3_6_60A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Alpha_Chitin_13_3_6_60A_4amber_aligned,
+Alpha_Chitin_16_4_7_75A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Alpha_Chitin_16_4_7_75A_4amber_aligned,
+Alpha_Chitin_8_2_4_40A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Alpha_Chitin_8_2_4_40A_4amber_aligned,
+Beta_Chitin_4_2_4_40A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Beta_Chitin_4_2_4_40A_4amber_aligned,
+Beta_Chitin_6_3_5_55A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Beta_Chitin_6_3_5_55A_4amber_aligned,
+Beta_Chitin_8_4_7_75A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_chitin_rad0.5_s2/Beta_Chitin_8_4_7_75A_4amber_aligned,

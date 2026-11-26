@@ -1,0 +1,12 @@
+pdb,rad,s,status,return_code,output_dir,error
+Beta_I_cellulose_5_5_4_40A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/Beta_I_cellulose_5_5_4_40A_4amber_aligned,
+Beta_I_cellulose_6_6_5_50A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/Beta_I_cellulose_6_6_5_50A_4amber_aligned,
+Beta_I_cellulose_6_7_5_55A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/Beta_I_cellulose_6_7_5_55A_4amber_aligned,
+Beta_I_cellulose_7_8_6_60A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/Beta_I_cellulose_7_8_6_60A_4amber_aligned,
+Beta_I_cellulose_8_9_7_70A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/Beta_I_cellulose_8_9_7_70A_4amber_aligned,
+III_cellulose_10_8_6_60A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/III_cellulose_10_8_6_60A_4amber_aligned,
+III_cellulose_12_10_7_75A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/III_cellulose_12_10_7_75A_4amber_aligned,
+III_cellulose_12_9_7_70A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/III_cellulose_12_9_7_70A_4amber_aligned,
+III_cellulose_7_5_4_40A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/III_cellulose_7_5_4_40A_4amber_aligned,
+III_cellulose_7_6_4_45A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/III_cellulose_7_6_4_45A_4amber_aligned,
+III_cellulose_9_7_5_50A_4amber_aligned.pdb,0.5,2,OK,0,/home/chiara/Desktop/COMENZE/Chitin_and_cellulose_surface/surfmap_outputs/fixed_cellulose_rad0.5_s2/III_cellulose_9_7_5_50A_4amber_aligned,
